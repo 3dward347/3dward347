@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-Complete CSS and HTML freeCodeCamp course.
-Currently Learning Javascript.
 <!--
 **3dward347/3dward347** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
